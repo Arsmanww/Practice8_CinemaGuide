@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        style="@style/MovieText.Title"
+        android:textColor="@color/header_subtitle"
+        android:text="@string/about" />
+
+    <TextView
+        style="@style/MovieText"
+        android:textColor="@color/white"
+        android:text="@string/description" />
+</LinearLayout>

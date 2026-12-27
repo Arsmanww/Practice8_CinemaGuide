@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Киноафиша</string>
+    <string name="today">Сегодня в кино</string>
+
+    <string name="movie_1">Человек-паук: Новый день</string>
+    <string name="genre_1">Фантастика</string>
+    <string name="times_1">11:00\u2002\u200215:30\u2002\u200219:00</string>
+
+    <string name="movie_2">Одиссея</string>
+    <string name="genre_2">Приключения</string>
+    <string name="times_2">12:20\u2002\u200217:00\u2002\u200221:30</string>
+
+    <string name="movie_3">Ёлки 13</string>
+    <string name="genre_3">Комедия</string>
+    <string name="times_3">10:30\u2002\u200214:10\u2002\u200218:20</string>
+
+    <string name="about">О приложении</string>
+    <string name="description">Здесь можно посмотреть сеансы на сегодня, отправить афишу друзьям или сохранить её в текстовый файл. Время сеансов указано для примера.</string>
+    <string name="share">Поделиться</string>
+    <string name="export">Экспорт</string>
+    <string name="confirm">Сохранить расписание сеансов в файл?</string>
+    <string name="filename">cinema.txt</string>
+    <string name="saved">Афиша сохранена</string>
+    <string name="error">Не удалось сохранить афишу</string>
+    <string name="entry">\n\n%1$s (%2$s)\n%3$s</string>
+</resources>

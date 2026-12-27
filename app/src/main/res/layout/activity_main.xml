@@ -1,0 +1,118 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/charcoal"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/paper"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:theme="@style/CinemaHeader"
+            android:background="@color/charcoal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginEnd="48dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_name"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="?android:attr/textColorPrimary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/today"
+                    android:textSize="16sp"
+                    android:textColor="?android:attr/textColorSecondary" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/about"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="8dp"
+                android:layout_gravity="end|center_vertical"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/about"
+                android:src="@drawable/info" />
+        </FrameLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:columnCount="2">
+
+            <FrameLayout style="@style/Poster">
+                <ImageView
+                    style="@style/PosterImage"
+                    android:layout_height="162dp"
+                    android:translationY="-18dp"
+                    android:src="@drawable/spider_man" />
+            </FrameLayout>
+
+            <LinearLayout style="@style/MovieDetails">
+                <TextView style="@style/MovieText.Title" android:text="@string/movie_1" />
+                <TextView style="@style/MovieText" android:text="@string/genre_1" />
+                <TextView style="@style/MovieText.Times" android:text="@string/times_1" />
+            </LinearLayout>
+
+            <FrameLayout style="@style/Poster">
+                <ImageView
+                    style="@style/PosterImage"
+                    android:src="@drawable/odyssey" />
+            </FrameLayout>
+
+            <LinearLayout style="@style/MovieDetails">
+                <TextView style="@style/MovieText.Title" android:text="@string/movie_2" />
+                <TextView style="@style/MovieText" android:text="@string/genre_2" />
+                <TextView style="@style/MovieText.Times" android:text="@string/times_2" />
+            </LinearLayout>
+
+            <FrameLayout style="@style/Poster">
+                <ImageView
+                    style="@style/PosterImage"
+                    android:src="@drawable/elki_13" />
+            </FrameLayout>
+
+            <LinearLayout style="@style/MovieDetails">
+                <TextView style="@style/MovieText.Title" android:text="@string/movie_3" />
+                <TextView style="@style/MovieText" android:text="@string/genre_3" />
+                <TextView style="@style/MovieText.Times" android:text="@string/times_3" />
+            </LinearLayout>
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="12dp"
+            android:paddingBottom="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnShare"
+                style="@style/CinemaButton"
+                android:text="@string/share" />
+
+            <Button
+                android:id="@+id/btnExport"
+                style="@style/CinemaButton"
+                android:text="@string/export" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

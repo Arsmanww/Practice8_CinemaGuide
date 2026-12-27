@@ -1,0 +1,20 @@
+<resources>
+    <color name="charcoal">#222222</color>
+    <color name="header_subtitle">#D0D0D0</color>
+    <color name="button_gray">#333333</color>
+    <color name="navy">#19243D</color>
+    <color name="paper">#F5F5F5</color>
+    <color name="red">#B32632</color>
+    <color name="muted">#666666</color>
+    <color name="gold">#FFD084</color>
+    <color name="peach">#F68E67</color>
+    <color name="rust">#BD4646</color>
+    <color name="plum">#642F4D</color>
+    <color name="ocean">#146581</color>
+    <color name="sea">#48B9B2</color>
+    <color name="foam">#FFF2CD</color>
+    <color name="sky">#394583</color>
+    <color name="lilac">#9785D8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
